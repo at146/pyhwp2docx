@@ -9,7 +9,7 @@
             "type": "go",
             "request": "launch",
             "mode": "auto",
-            "program": "/home/alex_linux/my_code/gotenberg/cmd/gotenberg/main.go",
+            "program": "${workspaceFolder}/cmd/gotenberg/main.go",
             "env": {
                 "CHROMIUM_BIN_PATH": "foo"
             }
